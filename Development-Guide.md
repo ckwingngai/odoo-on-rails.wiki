@@ -11,3 +11,8 @@
 ### Create a table
 * `rails g model [field_name]:[field_type]`
 * `rails db:migrate`
+
+### Update the table
+* `rails g migration AddSomeThingToModel some_thing:string`
+* SomeThing && some_thing is the attribute name added while Model is the table being updated
+* `rails db:migrate`
