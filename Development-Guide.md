@@ -5,6 +5,9 @@
 * Path: _/config/database.yml_
 * Change username and password
 
+### Static file
+* _/public_
+
 ### Lauch server
 * `rails s`
 
