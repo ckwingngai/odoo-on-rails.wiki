@@ -2,7 +2,8 @@
 * `bundle install`
 
 ### DB setting
-_/config/database.yml_
+* Path: _/config/database.yml_
+* Change username and password
 
 ### Lauch server
 * `rails server`
