@@ -19,3 +19,6 @@
 * `rails g migration AddSomeThingToModel some_thing:string`
 * SomeThing && some_thing is the attribute name added while Model is the table being updated
 * `rails db:migrate`
+
+### Many - Many relationship
+* http://guides.rubyonrails.org/association_basics.html
