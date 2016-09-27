@@ -9,4 +9,5 @@
 * `rails s`
 
 ### Create a table
-rails g model [field_name]:[field_type]
+`rails g model [field_name]:[field_type]`
+`rails db:migrate`
