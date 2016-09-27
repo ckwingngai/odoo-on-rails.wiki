@@ -22,3 +22,6 @@
 
 ### Many - Many relationship
 * http://guides.rubyonrails.org/association_basics.html
+
+### Auth0
+* https://manage.auth0.com/#/clients/hDb34f1c3evZ6o4nTW8WRdlbELoGdpE7/quickstart
