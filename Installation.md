@@ -1,3 +1,3 @@
-`bundle install` 
-`rails server`
+* `bundle install`
+* `rails server`
 
